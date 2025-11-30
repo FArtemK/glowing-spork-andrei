@@ -1,0 +1,283 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><root mode="0" new_person="true" authorized="true" birthdate="27.01.2004" fio="Иванов Андрей Юрьевич" gender="1">
+	<battery><test code="1004" name="kb99_1c_start_w1_1" time_limit="0" navigate="true" control_scroll="false" control="false" use_conclusion="false" use_stoping="false" time="1352" guid="8224ed5c-c058-11f0-879a-0ae0afa724ea" Battery_guid="6b287f43-c148-11f0-bbb9-8ce9ee7db5f8" fill="0" conclusion="" mode="Не пройден" registered="false" fb_user_guid="" fb_user_name="" fb_link_guid="" fb_link_name="" grade_unit_guid="" grade_unit_name="" grade_post_guid="" grade_post_name="">
+		<fact_data><section id="1004_0" code="0" name="kb99_1c_start_w1_1" shake="false" sample="0" time_limit="0" time="1352">
+			<qw name="Что такое платформа в системе 1С:Предприятие?" id="1004_0_1" code="1" valid_type="0" img="" time_limit="0" time="107">
+				<an name="Программа для управления работой конфигурации" id="1004_0_1_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Инструментальная среда, обеспечивающая работу конфигурации" id="1004_0_1_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Готовое прикладное решение" id="1004_0_1_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="База данных для хранения информации" id="1004_0_1_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что представляет собой конфигурация в системе 1С:Предприятие?" id="1004_0_2" code="2" valid_type="0" img="" time_limit="0" time="56">
+				<an name="Описание структуры данных и алгоритмов обработки" id="1004_0_2_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Исполняемый файл программы" id="1004_0_2_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Система управления базами данных" id="1004_0_2_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Операционная система" id="1004_0_2_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Какие режимы работы существуют в системе 1С:Предприятие?" id="1004_0_3" code="3" valid_type="0" img="" time_limit="0" time="34">
+				<an name="Административный и пользовательский" id="1004_0_3_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="1С:Предприятие и Конфигуратор" id="1004_0_3_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Серверный и клиентский" id="1004_0_3_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Отладочный и рабочий" id="1004_0_3_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="В чем основное отличие между платформой 8.2 и 8.3?" id="1004_0_4" code="4" valid_type="0" img="" time_limit="0" time="47">
+				<an name="8.3 имеет улучшенную производительность и новые возможности разработки" id="1004_0_4_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="8.2 более быстрая" id="1004_0_4_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="8.3 не поддерживает старые конфигурации" id="1004_0_4_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Нет существенных отличий" id="1004_0_4_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое толстый клиент в 1С:Предприятие?" id="1004_0_5" code="5" valid_type="0" img="" time_limit="0" time="25">
+				<an name="Клиент с большим объемом оперативной памяти" id="1004_0_5_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Клиентское приложение, содержащее всю логику работы и подключающееся напрямую к базе данных" id="1004_0_5_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Клиент, работающий только через веб-интерфейс" id="1004_0_5_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Клиент для работы на сервере" id="1004_0_5_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое тонкий клиент?" id="1004_0_6" code="6" valid_type="0" img="" time_limit="0" time="17">
+				<an name="Клиент с минимальными системными требованиями" id="1004_0_6_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Клиент без графического интерфейса" id="1004_0_6_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Клиентское приложение, в котором вся логика выполняется на сервере" id="1004_0_6_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Устаревшая версия клиента" id="1004_0_6_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что означает режим совместимости в 1С:Предприятие?" id="1004_0_7" code="7" valid_type="0" img="" time_limit="0" time="24">
+				<an name="Возможность работы с другими программами" id="1004_0_7_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Режим для обеспечения работы конфигураций предыдущих версий платформы" id="1004_0_7_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Совместимость с разными операционными системами" id="1004_0_7_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Режим работы нескольких пользователей" id="1004_0_7_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Чем отличаются управляемые формы от неуправляемых?" id="1004_0_8" code="8" valid_type="0" img="" time_limit="0" time="69">
+				<an name="Управляемые формы имеют больше элементов" id="1004_0_8_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Управляемые формы исполняются на сервере, неуправляемые - на клиенте" id="1004_0_8_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Управляемые формы работают быстрее" id="1004_0_8_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Неуправляемые формы не требуют программирования" id="1004_0_8_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что означает конфигурация на поддержке?" id="1004_0_9" code="9" valid_type="0" img="" time_limit="0" time="45">
+				<an name="Конфигурация с технической поддержкой пользователей" id="1004_0_9_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Конфигурация, требующая доработки" id="1004_0_9_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Конфигурация, получающая обновления от разработчика" id="1004_0_9_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Конфигурация на тестировании" id="1004_0_9_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое расширение конфигурации?" id="1004_0_10" code="10" valid_type="0" img="" time_limit="0" time="23">
+				<an name="Механизм для внесения изменений в конфигурацию без ее модификации" id="1004_0_10_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Дополнительный модуль для увеличения функциональности" id="1004_0_10_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Файл с новыми объектами конфигурации" id="1004_0_10_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Плагин для платформы" id="1004_0_10_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="В чем отличие файлового варианта работы от клиент-серверного?" id="1004_0_11" code="11" valid_type="0" img="" time_limit="0" time="92">
+				<an name="Файловый вариант работает быстрее" id="1004_0_11_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="В файловом варианте база данных хранится в файлах, в клиент-серверном - на SQL-сервере" id="1004_0_11_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Клиент-серверный вариант не требует установки платформы" id="1004_0_11_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Файловый вариант поддерживает больше пользователей" id="1004_0_11_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Для чего используется объект конфигурации Подсистема?" id="1004_0_12" code="12" valid_type="0" img="" time_limit="0" time="11">
+				<an name="Для создания таблиц базы данных" id="1004_0_12_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для описания бизнес-процессов" id="1004_0_12_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для группировки и организации объектов конфигурации в разделы интерфейса" id="1004_0_12_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Для управления правами доступа" id="1004_0_12_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Какие свойства имеет подсистема?" id="1004_0_13" code="13" valid_type="0" img="" time_limit="0" time="13">
+				<an name="Реквизиты и табличные части" id="1004_0_13_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Имя, синоним, картинка и включение в другие подсистемы" id="1004_0_13_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Только имя и описание" id="1004_0_13_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Измерения и ресурсы" id="1004_0_13_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Как отображаются подсистемы в интерфейсе прикладного решения?" id="1004_0_14" code="14" valid_type="0" img="" time_limit="0" time="30">
+				<an name="В виде списков" id="1004_0_14_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="В виде отчетов" id="1004_0_14_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="В виде разделов панели разделов" id="1004_0_14_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="В виде справочников" id="1004_0_14_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Для чего предназначен объект конфигурации Справочник?" id="1004_0_15" code="15" valid_type="0" img="" time_limit="0" time="18">
+				<an name="Для хранения документов" id="1004_0_15_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для выполнения расчетов" id="1004_0_15_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для хранения списков однородных элементов, используемых в учете" id="1004_0_15_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Для настройки интерфейса" id="1004_0_15_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Какие стандартные реквизиты есть у справочника?" id="1004_0_16" code="16" valid_type="0" img="" time_limit="0" time="8">
+				<an name="Код и Наименование" id="1004_0_16_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Дата и Номер" id="1004_0_16_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Период и Значение" id="1004_0_16_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Счет и Сумма" id="1004_0_16_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое табличная часть справочника?" id="1004_0_17" code="17" valid_type="0" img="" time_limit="0" time="74">
+				<an name="Таблица для печати" id="1004_0_17_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Форма списка элементов" id="1004_0_17_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Подчиненная таблица, связанная с элементом справочника отношением один-ко-многим" id="1004_0_17_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Отчет по данным справочника" id="1004_0_17_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Зачем нужны иерархические справочники?" id="1004_0_18" code="18" valid_type="0" img="" time_limit="0" time="8">
+				<an name="Для ускорения поиска" id="1004_0_18_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для красивого оформления" id="1004_0_18_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для организации элементов в виде дерева с группами и подгруппами" id="1004_0_18_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Для связи с документами" id="1004_0_18_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое родитель в иерархическом справочнике?" id="1004_0_19" code="19" valid_type="0" img="" time_limit="0" time="11">
+				<an name="Первый созданный элемент" id="1004_0_19_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Главный элемент базы данных" id="1004_0_19_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Элемент или группа, которой подчинены другие элементы" id="1004_0_19_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Владелец справочника" id="1004_0_19_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Зачем нужны подчиненные справочники?" id="1004_0_20" code="20" valid_type="0" img="" time_limit="0" time="68">
+				<an name="Для ускорения работы" id="1004_0_20_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для создания иерархии" id="1004_0_20_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для организации связи между справочниками, когда элементы одного принадлежат элементу другого" id="1004_0_20_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Для группировки данных" id="1004_0_20_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое владелец в подчиненном справочнике?" id="1004_0_21" code="21" valid_type="0" img="" time_limit="0" time="13">
+				<an name="Пользователь, создавший элемент" id="1004_0_21_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Элемент другого справочника, которому принадлежат элементы данного справочника" id="1004_0_21_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Администратор базы данных" id="1004_0_21_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Главный справочник системы" id="1004_0_21_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Какие основные формы существуют у справочника?" id="1004_0_22" code="22" valid_type="0" img="" time_limit="0" time="20">
+				<an name="Форма элемента, форма списка, форма выбора" id="1004_0_22_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Форма печати, форма редактирования" id="1004_0_22_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Форма ввода, форма вывода" id="1004_0_22_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Форма создания, форма удаления" id="1004_0_22_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое предопределенные элементы справочника?" id="1004_0_23" code="23" valid_type="0" img="" time_limit="0" time="61">
+				<an name="Элементы, созданные автоматически" id="1004_0_23_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Элементы с фиксированным кодом" id="1004_0_23_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Элементы, определенные в конфигурации и доступные через встроенный язык по имени" id="1004_0_23_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Элементы, созданные при первом запуске" id="1004_0_23_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Чем отличаются обычные элементы от предопределенных?" id="1004_0_24" code="24" valid_type="0" img="" time_limit="0" time="18">
+				<an name="Обычные можно редактировать" id="1004_0_24_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Предопределенные имеют специальный код" id="1004_0_24_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Предопределенные создаются автоматически при обновлении конфигурации и доступны по имени в коде" id="1004_0_24_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Обычные создаются пользователем вручную" id="1004_0_24_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+			</qw>
+			<qw name="Как пользователь может отличить предопределенные элементы?" id="1004_0_25" code="25" valid_type="0" img="" time_limit="0" time="49">
+				<an name="По цвету в списке" id="1004_0_25_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="По специальному значку" id="1004_0_25_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="По отсутствию возможности удаления и особому оформлению в интерфейсе" id="1004_0_25_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="По коду элемента" id="1004_0_25_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Как создать объект конфигурации Справочник?" id="1004_0_26" code="26" valid_type="0" img="" time_limit="0" time="10">
+				<an name="Через меню Файл" id="1004_0_26_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Через мастер создания" id="1004_0_26_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Через контекстное меню ветки Справочники в дереве конфигурации" id="1004_0_26_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Через панель инструментов" id="1004_0_26_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Как задать синоним стандартного реквизита справочника?" id="1004_0_27" code="27" valid_type="0" img="" time_limit="0" time="18">
+				<an name="В настройках базы данных" id="1004_0_27_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Через модуль справочника" id="1004_0_27_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="В панели свойств стандартного реквизита" id="1004_0_27_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="В форме элемента" id="1004_0_27_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Зачем нужна проверка заполнения у реквизитов?" id="1004_0_28" code="28" valid_type="0" img="" time_limit="0" time="16">
+				<an name="Для ускорения ввода данных" id="1004_0_28_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для красивого оформления" id="1004_0_28_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для контроля обязательности заполнения реквизита пользователем" id="1004_0_28_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Для автоматического заполнения" id="1004_0_28_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое быстрый выбор в справочнике?" id="1004_0_29" code="29" valid_type="0" img="" time_limit="0" time="19">
+				<an name="Выбор первого элемента" id="1004_0_29_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Выбор без открытия формы" id="1004_0_29_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Режим выбора элемента по началу наименования без открытия полного списка" id="1004_0_29_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Автоматический выбор" id="1004_0_29_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Для чего предназначен объект конфигурации Документ?" id="1004_0_30" code="30" valid_type="0" img="" time_limit="0" time="33">
+				<an name="Для хранения справочной информации" id="1004_0_30_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для печати отчетов" id="1004_0_30_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для регистрации хозяйственных операций и событий во времени" id="1004_0_30_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Для настройки интерфейса" id="1004_0_30_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Какими характерными особенностями обладает документ?" id="1004_0_31" code="31" valid_type="0" img="" time_limit="0" time="13">
+				<an name="Дата и номер" id="1004_0_31_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Код и наименование" id="1004_0_31_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Период и значение" id="1004_0_31_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Счет и сумма" id="1004_0_31_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое проведение документа?" id="1004_0_32" code="32" valid_type="0" img="" time_limit="0" time="23">
+				<an name="Печать документа" id="1004_0_32_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Сохранение документа" id="1004_0_32_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Запись движений документа в регистры, отражающих изменения в учете" id="1004_0_32_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Отправка документа" id="1004_0_32_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Какие основные формы существуют у документа?" id="1004_0_33" code="33" valid_type="0" img="" time_limit="0" time="13">
+				<an name="Форма ввода и форма печати" id="1004_0_33_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Форма документа и форма списка" id="1004_0_33_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Форма создания и форма удаления" id="1004_0_33_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Форма выбора и форма отчета" id="1004_0_33_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое события в системе 1С:Предприятие?" id="1004_0_34" code="34" valid_type="0" img="" time_limit="0" time="14">
+				<an name="Действия пользователя" id="1004_0_34_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Ошибки в программе" id="1004_0_34_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Значимые моменты в работе системы, на которые можно реагировать программно" id="1004_0_34_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Системные сообщения" id="1004_0_34_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое обработчик события?" id="1004_0_35" code="35" valid_type="0" img="" time_limit="0" time="13">
+				<an name="Процедура для обработки ошибок" id="1004_0_35_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Функция для расчета" id="1004_0_35_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Процедура или функция, выполняющаяся при наступлении события" id="1004_0_35_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Модуль для работы с данными" id="1004_0_35_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое модуль в 1С:Предприятие?" id="1004_0_36" code="36" valid_type="0" img="" time_limit="0" time="11">
+				<an name="Файл с данными" id="1004_0_36_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Объект конфигурации" id="1004_0_36_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Программный код на встроенном языке для конкретного объекта или приложения" id="1004_0_36_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Таблица базы данных" id="1004_0_36_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Зачем нужны общие модули?" id="1004_0_37" code="37" valid_type="0" img="" time_limit="0" time="7">
+				<an name="Для хранения данных" id="1004_0_37_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для создания отчетов" id="1004_0_37_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для размещения процедур и функций, используемых в разных частях конфигурации" id="1004_0_37_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Для настройки интерфейса" id="1004_0_37_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое Ветис.API?" id="1004_0_38" code="38" valid_type="0" img="" time_limit="0" time="46">
+				<an name="Программа для учета" id="1004_0_38_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="База данных животных" id="1004_0_38_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Система электронной ветеринарной сертификации для обмена данными" id="1004_0_38_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Веб-сайт для ветеринаров" id="1004_0_38_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Чем отличается Ветис.API от Меркурия?" id="1004_0_39" code="39" valid_type="0" img="" time_limit="0" time="42">
+				<an name="Это одно и то же" id="1004_0_39_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Меркурий - новая версия" id="1004_0_39_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Ветис.API - программный интерфейс, Меркурий - веб-система для работы пользователей" id="1004_0_39_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Ветис.API - только для экспорта" id="1004_0_39_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое ВСД?" id="1004_0_40" code="40" valid_type="0" img="" time_limit="0" time="18">
+				<an name="Ветеринарное свидетельство о доставке" id="1004_0_40_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Внутренний складской документ" id="1004_0_40_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Ветеринарно-сопроводительный документ для продукции животного происхождения" id="1004_0_40_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Временное санитарное разрешение" id="1004_0_40_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Зачем оформлять ВСД?" id="1004_0_41" code="41" valid_type="0" img="" time_limit="0" time="24">
+				<an name="Для бухгалтерского учета" id="1004_0_41_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для таможенного контроля" id="1004_0_41_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Для подтверждения ветеринарной безопасности продукции при перемещении" id="1004_0_41_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Для налоговой отчетности" id="1004_0_41_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое ХозСубъект в системе Меркурий?" id="1004_0_42" code="42" valid_type="0" img="" time_limit="0" time="19">
+				<an name="Владелец животных" id="1004_0_42_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Налогоплательщик" id="1004_0_42_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Юридическое лицо или ИП, зарегистрированное в системе Меркурий для оформления ВСД" id="1004_0_42_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Поставщик продукции" id="1004_0_42_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое Площадка в системе Меркурий?" id="1004_0_43" code="43" valid_type="0" img="" time_limit="0" time="6">
+				<an name="Территория предприятия" id="1004_0_43_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Место для торговли" id="1004_0_43_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Место осуществления деятельности хозяйствующего субъекта (склад, цех, магазин и т.п.)" id="1004_0_43_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Рынок для продажи" id="1004_0_43_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Какие бывают операции ВСД?" id="1004_0_44" code="44" valid_type="0" img="" time_limit="0" time="32">
+				<an name="Оформление, гашение, погашение, объединение, разукомплектование" id="1004_0_44_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Оформление, гашение, объединение, инвентаризация" id="1004_0_44_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Создание и удаление" id="1004_0_44_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Отправка и получение" id="1004_0_44_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое гашение ВСД?" id="1004_0_45" code="45" valid_type="0" img="" time_limit="0" time="18">
+				<an name="Удаление документа" id="1004_0_45_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Отмена операции" id="1004_0_45_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Операция, указывающая на использование продукции в производстве или реализацию конечному потребителю" id="1004_0_45_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Архивирование документа" id="1004_0_45_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+			<qw name="Что такое регионализация в контексте ветеринарии?" id="1004_0_46" code="46" valid_type="0" img="" time_limit="0" time="18">
+				<an name="Деление на административные районы" id="1004_0_46_1" code="1" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Распределение ответственности" id="1004_0_46_2" code="2" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+				<an name="Разделение территорий по степени благополучия в отношении заразных болезней животных" id="1004_0_46_3" code="3" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="true"/>
+				<an name="Установление границ зон обслуживания" id="1004_0_46_4" code="4" type="r" img="" max_value="0" min_value="0" snap_value="0" tick_value="0" x="0" y="0" height="0" width="0" adapt="" tv="" nv="" selected="false"/>
+			</qw>
+		</section></fact_data>
+		
+	</test></battery>
+</root>
